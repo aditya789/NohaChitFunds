@@ -161,7 +161,7 @@ The login field accepts either a text username or a numeric mobile identifier.
 New users can register from the login screen using:
 
 - Name
-- Username or mobile number
+- Mobile Number / Username
 - Password
 
 Registered users receive the `member` role automatically.
