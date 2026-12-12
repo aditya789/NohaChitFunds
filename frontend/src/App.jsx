@@ -103,7 +103,8 @@ export default function App() {
 
   const selected = chits.find((item) => String(item.id) === String(selectedChitId))
   const admin = currentUser?.user_type === 'admin'
-  const canView = (key, fallback = true) => admin ? true : (permissions.find((item) => item.column_key === key)?.member_can_view ?? fallback)
+  const canView = (key, fallback = true) =>
+    permissions.find((item) => item.column_key === key)?.member_can_view ?? fallback
 
   if (token) return (
     <main className="home-page">
@@ -111,7 +112,34 @@ export default function App() {
       <div className="home-content">
         <div className="home-title-row"><div><p className="home-eyebrow">DASHBOARD</p><h1>Welcome back</h1></div><div className="chit-selector"><label htmlFor="chit-select">Select chit</label><div className="select-wrap"><select id="chit-select" value={selectedChitId} onChange={(event) => { setSelectedChitId(event.target.value); localStorage.setItem('noha_selected_chit', event.target.value) }}>{chits.map((chit) => <option key={chit.id} value={chit.id}>{chit.name} ({money(chit.total_value).replace(/\.00$/, '')})</option>)}</select></div></div></div>
 
-        {selected && <section className="chit-summary"><div><p>Selected chit</p><h2>{selected.name}</h2></div>{admin && <button type="button" className="card-settings-button" onClick={() => setSettingsOpen(true)} aria-label="Chit settings"><svg viewBox="0 0 24 24"><path d="M12 15.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7Z"/><path d="M12 2v3M12 19v3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M2 12h3M19 12h3M4.9 19.1l2.1-2.1M17 7l2.1-2.1"/></svg></button>}<div className="summary-value"><p>Chit value</p><strong>{money(selected.total_value)}</strong></div></section>}
+        {selected && (
+          <section className="chit-summary selected-chit-card" aria-label="Selected chit summary">
+            <div className="selected-chit-main">
+              <div className="selected-chit-icon" aria-hidden="true">₹</div>
+              <div>
+                <p>Selected chit</p>
+                <h2>{selected.name}</h2>
+                <span className={`lifecycle-badge ${selected.lifecycle_status}`}>{selected.lifecycle_status}</span>
+              </div>
+            </div>
+
+            <div className="selected-chit-meta">
+              <div className="summary-value">
+                <p>Chit value</p>
+                <strong>{money(selected.total_value)}</strong>
+              </div>
+              <div className="summary-duration">
+                <p>Duration</p>
+                <strong>{selected.duration_months} months</strong>
+              </div>
+              {admin && (
+                <button type="button" className="card-settings-button" onClick={() => setSettingsOpen(true)} aria-label="Chit settings">
+                  <svg viewBox="0 0 24 24"><path d="M12 15.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7Z"/><path d="M12 2v3M12 19v3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M2 12h3M19 12h3M4.9 19.1l2.1-2.1M17 7l2.1-2.1"/></svg>
+                </button>
+              )}
+            </div>
+          </section>
+        )}
 
         {selected && <section className="schedule-section"><div className="schedule-heading"><div><p className="home-eyebrow">MONTHLY TABLE</p><div className="schedule-title-line"><h2>{selected.name} - {money(selected.total_value)}</h2><span className={`lifecycle-badge ${selected.lifecycle_status}`}>{selected.lifecycle_status}</span></div></div><span>{selected.duration_months} months</span></div>
           <div className="schedule-table-wrap"><table className="schedule-table"><thead><tr>{canView('s_no') && <th>S.no</th>}{canView('month') && <th>Month</th>}{canView('amount_normal') && <th>Amount to Pay (Not Lifted)</th>}{canView('amount_lifted') && <th>Amount to Pay (Lifted)</th>}{canView('amount_you_get') && <th>Amount You Will Get</th>}{canView('who_lifted', false) && <th>Who Lifted</th>}</tr></thead><tbody>{schedule.map((row) => <tr key={row.period} className={admin ? 'editable-schedule-row' : ''} onClick={() => admin && (setSettingsOpen(true), setEditingRow(row))}>{canView('s_no') && <td data-label="S.No">{row.period}</td>}{canView('month') && <td data-label="Month">{row.month_name}</td>}{canView('amount_normal') && <td data-label="Not Lifted">{money(row.amount_normal)}</td>}{canView('amount_lifted') && <td data-label="Lifted">{money(row.amount_lifted)}</td>}{canView('amount_you_get') && <td data-label="Amount You Get">{money(row.amount_you_get)}</td>}{canView('who_lifted', false) && <td data-label="Who Lifted">{row.lifted_by || '-'}</td>}</tr>)}</tbody></table></div>

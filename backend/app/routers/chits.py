@@ -82,25 +82,6 @@ def get_chit_schedule(
         raise HTTPException(404, "Chit not found")
 
     rows = db.query(models[chit_id]).order_by(models[chit_id].period).all()
-    user = get_current_user(credentials, db)
-
-    if user is None or user.user_type == "member":
-        permission_rows = db.query(ChitMemberPermission).filter_by(chit_id=chit_id).all()
-        permissions = {item.column_key: item.member_can_view for item in permission_rows}
-
-        for row in rows:
-            if not permissions.get("s_no", True):
-                row.period = 0
-            if not permissions.get("month", True):
-                row.month_name = ""
-            if not permissions.get("amount_normal", True):
-                row.amount_normal = 0
-            if not permissions.get("amount_lifted", True):
-                row.amount_lifted = 0
-            if not permissions.get("amount_you_get", True):
-                row.amount_you_get = 0
-            if not permissions.get("who_lifted", False):
-                row.lifted_by = ""
 
     return rows
 
