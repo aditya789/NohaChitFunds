@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: noha-chit-funds
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: DATABASE_URL
+        value: sqlite:///../data/chitfund.db
+      - key: SECRET_KEY
+        generateValue: true
+      - key: CORS_ORIGINS
+        value: https://noha-chit-funds.onrender.com

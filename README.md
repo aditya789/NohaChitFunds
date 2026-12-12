@@ -277,3 +277,28 @@ http://127.0.0.1:8000
 ```
 
 Both servers must run at the same time.
+
+## Render deployment
+
+This repository includes a root `Dockerfile` and `render.yaml` for a full-stack deployment.
+
+In Render:
+
+1. Create a Web Service from the GitHub repository.
+2. Select **Docker** as the runtime.
+3. Use `./Dockerfile` as the Dockerfile path.
+4. Use `.` as the Docker context.
+5. Set `SECRET_KEY` to a secure random value.
+6. Set the health check path to `/api/health`.
+
+The Docker image builds the React frontend and FastAPI backend together. The application is available at the service root URL.
+
+Local Docker test:
+
+```powershell
+cd D:\Projects\noha_chits
+docker build -t noha-chit-funds .
+docker run --rm -p 8000:8000 -e PORT=8000 noha-chit-funds
+```
+
+Open `http://127.0.0.1:8000`.
