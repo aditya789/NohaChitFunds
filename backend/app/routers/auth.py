@@ -13,9 +13,12 @@ bearer = HTTPBearer()
 
 @router.post("/register", response_model=UserOut, status_code=201)
 def register(payload: UserCreate, db: Session = Depends(get_db)):
-    if db.query(User).filter(User.phone == payload.phone).first():
-        raise HTTPException(409, "Phone number already registered")
-    user = User(name=payload.name, phone=payload.phone, hashed_password=hash_password(payload.password), user_type=UserType.MEMBER.value)
+    identifier = payload.phone.strip()
+    if not identifier:
+        raise HTTPException(400, "Username or mobile number is required")
+    if db.query(User).filter(User.phone == identifier).first():
+        raise HTTPException(409, "Username or mobile number already registered")
+    user = User(name=payload.name.strip(), phone=identifier, hashed_password=hash_password(payload.password), user_type=UserType.MEMBER.value)
     db.add(user)
     db.commit()
     db.refresh(user)
@@ -24,9 +27,10 @@ def register(payload: UserCreate, db: Session = Depends(get_db)):
 
 @router.post("/login", response_model=TokenOut)
 def login(payload: LoginRequest, db: Session = Depends(get_db)):
-    user = db.query(User).filter(User.phone == payload.phone, User.is_active == True).first()
+    identifier = payload.phone.strip()
+    user = db.query(User).filter(User.phone == identifier, User.is_active == True).first()
     if not user or not verify_password(payload.password, user.hashed_password):
-        raise HTTPException(status.HTTP_401_UNAUTHORIZED, "Invalid phone number or password")
+        raise HTTPException(status.HTTP_401_UNAUTHORIZED, "Invalid username/mobile number or password")
     return TokenOut(access_token=create_access_token(str(user.id), user.user_type))
 
 

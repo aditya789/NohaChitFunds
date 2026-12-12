@@ -148,18 +148,20 @@ Typical login credentials:
 
 ```text
 Demo member
-Mobile: 9999999999
+Username/mobile: 9999999999
 Password: demo1234
 
 Administrator
-Mobile: admin
+Username: admin
 Password: admin123
 ```
+
+The login field accepts either a text username or a numeric mobile identifier.
 
 New users can register from the login screen using:
 
 - Name
-- Mobile number
+- Username or mobile number
 - Password
 
 Registered users receive the `member` role automatically.

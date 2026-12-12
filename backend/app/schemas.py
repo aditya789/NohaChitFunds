@@ -3,7 +3,7 @@ from pydantic import BaseModel, Field
 
 class UserCreate(BaseModel):
     name: str = Field(min_length=2, max_length=100)
-    phone: str = Field(min_length=8, max_length=20)
+    phone: str = Field(min_length=1, max_length=100)
     password: str = Field(min_length=8)
 
 
@@ -16,7 +16,7 @@ class UserOut(BaseModel):
 
 
 class LoginRequest(BaseModel):
-    phone: str
+    phone: str = Field(min_length=1, max_length=100)
     password: str
 
 
