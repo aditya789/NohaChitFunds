@@ -1,0 +1,23 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Run FastAPI",
+      "type": "shell",
+      "command": "uv",
+      "args": ["run", "python", "-m", "uvicorn", "app.main:app", "--reload", "--host", "127.0.0.1", "--port", "8000"],
+      "group": "build",
+      "problemMatcher": [],
+      "options": { "cwd": "${workspaceFolder}/backend" }
+    },
+    {
+      "label": "Run React UI",
+      "type": "shell",
+      "command": "npm",
+      "args": ["run", "dev"],
+      "group": "build",
+      "problemMatcher": [],
+      "options": { "cwd": "${workspaceFolder}/frontend" }
+    }
+  ]
+}

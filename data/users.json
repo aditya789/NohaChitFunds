@@ -1,0 +1,6 @@
+{
+  "users": [
+    {"name": "Administrator", "phone": "admin", "password": "admin123", "user_type": "admin", "is_active": true},
+    {"name": "Demo Member", "phone": "9999999999", "password": "demo1234", "user_type": "member", "is_active": true}
+  ]
+}

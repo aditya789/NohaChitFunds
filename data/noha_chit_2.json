@@ -1,0 +1,21 @@
+{
+  "name": "Noha Chit 2",
+  "code": "NOHA02",
+  "total_value": 100000,
+  "duration_months": 10,
+  "member_limit": 10,
+  "monthly_contribution": 10000,
+  "lifecycle_status": "completed",
+  "schedule": [
+    {"period": 1, "month_name": "September", "amount_normal": 10000, "amount_lifted": 10000, "amount_you_get": 96000, "lifted_by": "Bharani", "status": "completed"},
+    {"period": 2, "month_name": "October", "amount_normal": 10000, "amount_lifted": 10000, "amount_you_get": 98000, "lifted_by": "", "status": "completed"},
+    {"period": 3, "month_name": "November", "amount_normal": 10000, "amount_lifted": 12000, "amount_you_get": 100000, "lifted_by": "Aditya", "status": "running"},
+    {"period": 4, "month_name": "December", "amount_normal": 10000, "amount_lifted": 12000, "amount_you_get": 102000, "lifted_by": "Syamela", "status": "new"},
+    {"period": 5, "month_name": "January", "amount_normal": 10000, "amount_lifted": 12000, "amount_you_get": 104000, "lifted_by": "Rajeswari", "status": "new"},
+    {"period": 6, "month_name": "February", "amount_normal": 10000, "amount_lifted": 12000, "amount_you_get": 106000, "lifted_by": "Bharani", "status": "new"},
+    {"period": 7, "month_name": "March", "amount_normal": 10000, "amount_lifted": 12000, "amount_you_get": 108000, "lifted_by": "Nandini/Naveen", "status": "new"},
+    {"period": 8, "month_name": "April", "amount_normal": 10000, "amount_lifted": 12000, "amount_you_get": 110000, "lifted_by": "Haritha", "status": "new"},
+    {"period": 9, "month_name": "May", "amount_normal": 10000, "amount_lifted": 12000, "amount_you_get": 112000, "lifted_by": "Prathiba", "status": "new"},
+    {"period": 10, "month_name": "June", "amount_normal": 10000, "amount_lifted": 12000, "amount_you_get": 114000, "lifted_by": "Deepa", "status": "new"}
+  ]
+}

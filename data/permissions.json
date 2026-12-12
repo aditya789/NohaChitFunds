@@ -1,0 +1,45 @@
+{
+  "permissions": [
+    {"chit_id": 1, "column_key": "s_no", "member_can_view": true},
+    {"chit_id": 1, "column_key": "month", "member_can_view": true},
+    {"chit_id": 1, "column_key": "amount_normal", "member_can_view": true},
+    {"chit_id": 1, "column_key": "amount_lifted", "member_can_view": true},
+    {"chit_id": 1, "column_key": "amount_you_get", "member_can_view": true},
+    {"chit_id": 1, "column_key": "who_lifted", "member_can_view": false},
+
+    {"chit_id": 2, "column_key": "s_no", "member_can_view": true},
+    {"chit_id": 2, "column_key": "month", "member_can_view": true},
+    {"chit_id": 2, "column_key": "amount_normal", "member_can_view": true},
+    {"chit_id": 2, "column_key": "amount_lifted", "member_can_view": true},
+    {"chit_id": 2, "column_key": "amount_you_get", "member_can_view": true},
+    {"chit_id": 2, "column_key": "who_lifted", "member_can_view": false},
+
+    {"chit_id": 3, "column_key": "s_no", "member_can_view": true},
+    {"chit_id": 3, "column_key": "month", "member_can_view": true},
+    {"chit_id": 3, "column_key": "amount_normal", "member_can_view": true},
+    {"chit_id": 3, "column_key": "amount_lifted", "member_can_view": true},
+    {"chit_id": 3, "column_key": "amount_you_get", "member_can_view": true},
+    {"chit_id": 3, "column_key": "who_lifted", "member_can_view": false},
+
+    {"chit_id": 4, "column_key": "s_no", "member_can_view": true},
+    {"chit_id": 4, "column_key": "month", "member_can_view": true},
+    {"chit_id": 4, "column_key": "amount_normal", "member_can_view": true},
+    {"chit_id": 4, "column_key": "amount_lifted", "member_can_view": true},
+    {"chit_id": 4, "column_key": "amount_you_get", "member_can_view": true},
+    {"chit_id": 4, "column_key": "who_lifted", "member_can_view": false},
+
+    {"chit_id": 5, "column_key": "s_no", "member_can_view": true},
+    {"chit_id": 5, "column_key": "month", "member_can_view": true},
+    {"chit_id": 5, "column_key": "amount_normal", "member_can_view": true},
+    {"chit_id": 5, "column_key": "amount_lifted", "member_can_view": true},
+    {"chit_id": 5, "column_key": "amount_you_get", "member_can_view": true},
+    {"chit_id": 5, "column_key": "who_lifted", "member_can_view": false},
+
+    {"chit_id": 6, "column_key": "s_no", "member_can_view": true},
+    {"chit_id": 6, "column_key": "month", "member_can_view": true},
+    {"chit_id": 6, "column_key": "amount_normal", "member_can_view": true},
+    {"chit_id": 6, "column_key": "amount_lifted", "member_can_view": true},
+    {"chit_id": 6, "column_key": "amount_you_get", "member_can_view": true},
+    {"chit_id": 6, "column_key": "who_lifted", "member_can_view": false}
+  ]
+}

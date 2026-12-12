@@ -1,0 +1,31 @@
+{
+  "name": "Noha Chit 3",
+  "code": "NOHA03",
+  "total_value": 300000,
+  "duration_months": 20,
+  "member_limit": 20,
+  "monthly_contribution": 13000,
+  "lifecycle_status": "completed",
+  "schedule": [
+    {"period": 1, "month_name": "October,2026", "amount_normal": 13000, "amount_lifted": 13000, "amount_you_get": 215000, "lifted_by": "Laxmi,Balaji,Tarak", "status": "new"},
+    {"period": 2, "month_name": "November,2026", "amount_normal": 13000, "amount_lifted": 13000, "amount_you_get": 217000, "lifted_by": "Prathiba", "status": "new"},
+    {"period": 3, "month_name": "December,2026", "amount_normal": 13000, "amount_lifted": 13000, "amount_you_get": 219000, "lifted_by": "Bhavani", "status": "new"},
+    {"period": 4, "month_name": "January,2027", "amount_normal": 13000, "amount_lifted": 13000, "amount_you_get": 221000, "lifted_by": "Laxmi Prakash", "status": "new"},
+    {"period": 5, "month_name": "February,2027", "amount_normal": 13000, "amount_lifted": 13000, "amount_you_get": 223000, "lifted_by": "Veda Prakash", "status": "new"},
+    {"period": 6, "month_name": "March,2027", "amount_normal": 13000, "amount_lifted": 13000, "amount_you_get": 225000, "lifted_by": "Jesssi", "status": "new"},
+    {"period": 7, "month_name": "April,2027", "amount_normal": 13000, "amount_lifted": 13000, "amount_you_get": 227000, "lifted_by": "Prakash Lakshmi", "status": "new"},
+    {"period": 8, "month_name": "May,2027", "amount_normal": 13000, "amount_lifted": 13000, "amount_you_get": 229000, "lifted_by": "Priya", "status": "new"},
+    {"period": 9, "month_name": "June,2027", "amount_normal": 13000, "amount_lifted": 13000, "amount_you_get": 231000, "lifted_by": "Priya/Prathiba", "status": "new"},
+    {"period": 10, "month_name": "July,2027", "amount_normal": 13000, "amount_lifted": 13000, "amount_you_get": 233000, "lifted_by": "Priya/Prathiba", "status": "new"},
+    {"period": 11, "month_name": "August,2027", "amount_normal": 13000, "amount_lifted": 13000, "amount_you_get": 237000, "lifted_by": "Uma", "status": "new"},
+    {"period": 12, "month_name": "September,2027", "amount_normal": 13000, "amount_lifted": 13000, "amount_you_get": 241000, "lifted_by": "Bhavani", "status": "new"},
+    {"period": 13, "month_name": "October,2027", "amount_normal": 13000, "amount_lifted": 13000, "amount_you_get": 245000, "lifted_by": "Syamela", "status": "new"},
+    {"period": 14, "month_name": "November,2027", "amount_normal": 13000, "amount_lifted": 13000, "amount_you_get": 249000, "lifted_by": "Amee", "status": "new"},
+    {"period": 15, "month_name": "December,2027", "amount_normal": 13000, "amount_lifted": 13000, "amount_you_get": 253000, "lifted_by": "Raja", "status": "new"},
+    {"period": 16, "month_name": "January,2028", "amount_normal": 13000, "amount_lifted": 13000, "amount_you_get": 261000, "lifted_by": "Priya", "status": "new"},
+    {"period": 17, "month_name": "February,2028", "amount_normal": 13000, "amount_lifted": 13000, "amount_you_get": 269000, "lifted_by": "Haritha", "status": "new"},
+    {"period": 18, "month_name": "March,2028", "amount_normal": 13000, "amount_lifted": 13000, "amount_you_get": 277000, "lifted_by": "Syamela", "status": "new"},
+    {"period": 19, "month_name": "April,2028", "amount_normal": 13000, "amount_lifted": 13000, "amount_you_get": 285000, "lifted_by": "Naveen", "status": "new"},
+    {"period": 20, "month_name": "May,2028", "amount_normal": 13000, "amount_lifted": 13000, "amount_you_get": 295000, "lifted_by": "Mounika", "status": "new"}
+  ]
+}

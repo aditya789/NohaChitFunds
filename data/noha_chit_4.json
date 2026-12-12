@@ -1,0 +1,31 @@
+{
+  "name": "Noha Chit 4",
+  "code": "NOHA04",
+  "total_value": 100000,
+  "duration_months": 20,
+  "member_limit": 20,
+  "monthly_contribution": 5000,
+  "lifecycle_status": "running",
+  "schedule": [
+    {"period": 1, "month_name": "July,2025", "amount_normal": 5000, "amount_lifted": 5000, "amount_you_get": 82000, "lifted_by": "Aditya", "status": "completed"},
+    {"period": 2, "month_name": "August,2025", "amount_normal": 5000, "amount_lifted": 5000, "amount_you_get": 83000, "lifted_by": "Aditya", "status": "completed"},
+    {"period": 3, "month_name": "September,2025", "amount_normal": 5000, "amount_lifted": 5000, "amount_you_get": 84000, "lifted_by": "Priyamka", "status": "completed"},
+    {"period": 4, "month_name": "October,2025", "amount_normal": 5000, "amount_lifted": 5000, "amount_you_get": 85000, "lifted_by": "Bhavani", "status": "completed"},
+    {"period": 5, "month_name": "November,2025", "amount_normal": 5000, "amount_lifted": 5000, "amount_you_get": 86000, "lifted_by": "Bhavani", "status": "completed"},
+    {"period": 6, "month_name": "December,2025", "amount_normal": 5000, "amount_lifted": 5000, "amount_you_get": 87000, "lifted_by": "Syamela", "status": "completed"},
+    {"period": 7, "month_name": "January,2026", "amount_normal": 5000, "amount_lifted": 5000, "amount_you_get": 88000, "lifted_by": "Syamela", "status": "completed"},
+    {"period": 8, "month_name": "February,2026", "amount_normal": 5000, "amount_lifted": 5000, "amount_you_get": 89000, "lifted_by": "Deepa", "status": "completed"},
+    {"period": 9, "month_name": "March,2026", "amount_normal": 5000, "amount_lifted": 5000, "amount_you_get": 90000, "lifted_by": "Prakash", "status": "running"},
+    {"period": 10, "month_name": "April,2026", "amount_normal": 5000, "amount_lifted": 5000, "amount_you_get": 91000, "lifted_by": "Sitaram", "status": "new"},
+    {"period": 11, "month_name": "May,2026", "amount_normal": 5000, "amount_lifted": 5000, "amount_you_get": 95000, "lifted_by": "Giri", "status": "new"},
+    {"period": 12, "month_name": "June,2026", "amount_normal": 5000, "amount_lifted": 5000, "amount_you_get": 96000, "lifted_by": "Balaji", "status": "new"},
+    {"period": 13, "month_name": "July,2026", "amount_normal": 5000, "amount_lifted": 5000, "amount_you_get": 97000, "lifted_by": "Giri", "status": "new"},
+    {"period": 14, "month_name": "August,2026", "amount_normal": 5000, "amount_lifted": 5000, "amount_you_get": 99000, "lifted_by": "Balaji", "status": "new"},
+    {"period": 15, "month_name": "September,2026", "amount_normal": 5000, "amount_lifted": 5000, "amount_you_get": 101000, "lifted_by": "Giri", "status": "new"},
+    {"period": 16, "month_name": "October,2026", "amount_normal": 5000, "amount_lifted": 5000, "amount_you_get": 104000, "lifted_by": "", "status": "new"},
+    {"period": 17, "month_name": "November,2026", "amount_normal": 5000, "amount_lifted": 5000, "amount_you_get": 107000, "lifted_by": "", "status": "new"},
+    {"period": 18, "month_name": "December,2026", "amount_normal": 5000, "amount_lifted": 5000, "amount_you_get": 110000, "lifted_by": "", "status": "new"},
+    {"period": 19, "month_name": "January,2027", "amount_normal": 5000, "amount_lifted": 5000, "amount_you_get": 113000, "lifted_by": "", "status": "new"},
+    {"period": 20, "month_name": "February,2027", "amount_normal": 5000, "amount_lifted": 5000, "amount_you_get": 116000, "lifted_by": "", "status": "new"}
+  ]
+}

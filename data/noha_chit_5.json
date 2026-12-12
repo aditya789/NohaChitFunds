@@ -1,0 +1,26 @@
+{
+  "name": "Noha Chit 5",
+  "code": "NOHA05",
+  "total_value": 200000,
+  "duration_months": 15,
+  "member_limit": 15,
+  "monthly_contribution": 12000,
+  "lifecycle_status": "running",
+  "schedule": [
+    {"period": 1, "month_name": "May", "amount_normal": 12000, "amount_lifted": 12000, "amount_you_get": 153000, "lifted_by": "Prakash", "status": "completed"},
+    {"period": 2, "month_name": "June", "amount_normal": 12000, "amount_lifted": 12000, "amount_you_get": 155000, "lifted_by": "", "status": "completed"},
+    {"period": 3, "month_name": "July", "amount_normal": 12000, "amount_lifted": 12000, "amount_you_get": 157000, "lifted_by": "Vishnu", "status": "completed"},
+    {"period": 4, "month_name": "August", "amount_normal": 12000, "amount_lifted": 12000, "amount_you_get": 159000, "lifted_by": "Bhavani", "status": "completed"},
+    {"period": 5, "month_name": "September", "amount_normal": 12000, "amount_lifted": 12000, "amount_you_get": 161000, "lifted_by": "", "status": "completed"},
+    {"period": 6, "month_name": "October", "amount_normal": 12000, "amount_lifted": 12000, "amount_you_get": 164000, "lifted_by": "Jestima", "status": "completed"},
+    {"period": 7, "month_name": "November", "amount_normal": 12000, "amount_lifted": 12000, "amount_you_get": 167000, "lifted_by": "", "status": "running"},
+    {"period": 8, "month_name": "December", "amount_normal": 12000, "amount_lifted": 12000, "amount_you_get": 170000, "lifted_by": "Rajeswari/Aruna -3", "status": "new"},
+    {"period": 9, "month_name": "January", "amount_normal": 12000, "amount_lifted": 12000, "amount_you_get": 173000, "lifted_by": "", "status": "new"},
+    {"period": 10, "month_name": "February", "amount_normal": 12000, "amount_lifted": 12000, "amount_you_get": 176000, "lifted_by": "", "status": "new"},
+    {"period": 11, "month_name": "March", "amount_normal": 12000, "amount_lifted": 12000, "amount_you_get": 181000, "lifted_by": "", "status": "new"},
+    {"period": 12, "month_name": "April", "amount_normal": 12000, "amount_lifted": 12000, "amount_you_get": 186000, "lifted_by": "", "status": "new"},
+    {"period": 13, "month_name": "May", "amount_normal": 12000, "amount_lifted": 12000, "amount_you_get": 191000, "lifted_by": "", "status": "new"},
+    {"period": 14, "month_name": "June", "amount_normal": 12000, "amount_lifted": 12000, "amount_you_get": 196000, "lifted_by": "", "status": "new"},
+    {"period": 15, "month_name": "July", "amount_normal": 12000, "amount_lifted": 12000, "amount_you_get": 201000, "lifted_by": "", "status": "new"}
+  ]
+}

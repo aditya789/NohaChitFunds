@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" role="img" aria-labelledby="title desc">
+  <title id="title">Noha Chit Funds butterfly savings logo</title>
+  <desc id="desc">A bright butterfly logo with a girl, boy, and rupee growth symbol</desc>
+  <defs>
+    <linearGradient id="wingLeft" x1="35" y1="42" x2="158" y2="174" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#dfff72"/><stop offset="1" stop-color="#64c6a3"/>
+    </linearGradient>
+    <linearGradient id="wingRight" x1="285" y1="42" x2="162" y2="174" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#b4ebbf"/><stop offset="1" stop-color="#55b0a0"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="7" stdDeviation="7" flood-color="#1f5e50" flood-opacity=".16"/>
+    </filter>
+  </defs>
+
+  <!-- left butterfly wing -->
+  <path d="M158 102C137 52 94 32 57 50c-30 15-38 52-18 76 16 18 42 22 67 12-20 7-36 21-43 43 29 2 58-9 95-56Z" fill="url(#wingLeft)" stroke="#315e52" stroke-width="3.5" filter="url(#shadow)"/>
+  <path d="M143 108C119 76 87 64 58 76c23 15 43 34 55 55" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".82"/>
+  <circle cx="79" cy="82" r="10" fill="#315e52"/><circle cx="72" cy="125" r="7" fill="#315e52"/>
+
+  <!-- right butterfly wing -->
+  <path d="M162 102c21-50 64-70 101-52 30 15 38 52 18 76-16 18-42 22-67 12 20 7 36 21 43 43-29 2-58-9-95-56Z" fill="url(#wingRight)" stroke="#315e52" stroke-width="3.5" filter="url(#shadow)"/>
+  <path d="M177 108c24-32 56-44 85-32-23 15-43 34-55 55" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".82"/>
+  <circle cx="241" cy="82" r="10" fill="#315e52"/><circle cx="248" cy="125" r="7" fill="#315e52"/>
+
+  <!-- antennae -->
+  <path d="M153 78c-10-17-21-24-34-27M167 78c10-17 21-24 34-27" fill="none" stroke="#315e52" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="119" cy="51" r="6" fill="#84ceb1"/><circle cx="201" cy="51" r="6" fill="#84ceb1"/>
+
+  <!-- girl -->
+  <circle cx="137" cy="112" r="24" fill="#efc69f" stroke="#315e52" stroke-width="2.5"/>
+  <path d="M115 106c3-21 17-32 34-26 12 4 18 14 18 27-12-7-26-9-41-4-4 2-8 3-11 3Z" fill="#315e52"/>
+  <path d="M119 91c-1-16 8-28 20-32 15-5 29 3 35 16-18-3-36 4-55 16Z" fill="#54806f"/>
+  <circle cx="129" cy="113" r="2.5" fill="#315e52"/><circle cx="145" cy="113" r="2.5" fill="#315e52"/>
+  <path d="M130 125c5 5 10 5 15 0" fill="none" stroke="#315e52" stroke-width="3" stroke-linecap="round"/>
+  <path d="M112 143c5-10 14-15 25-15 11 0 20 5 24 15l-5 24h-39Z" fill="#75cda9" stroke="#315e52" stroke-width="2.5"/>
+
+  <!-- boy -->
+  <circle cx="183" cy="112" r="23" fill="#f5d2aa" stroke="#315e52" stroke-width="2.5"/>
+  <path d="M161 106c3-19 15-29 31-28 13 1 22 9 24 22-10-5-21-6-32-3-8 2-15 5-23 9Z" fill="#315e52"/>
+  <circle cx="176" cy="113" r="2.5" fill="#315e52"/><circle cx="191" cy="113" r="2.5" fill="#315e52"/>
+  <path d="M177 125c5 5 10 5 15 0" fill="none" stroke="#315e52" stroke-width="3" stroke-linecap="round"/>
+  <path d="M158 143c5-10 14-15 25-15 12 0 21 6 26 15l-5 24h-41Z" fill="#d7e99d" stroke="#315e52" stroke-width="2.5"/>
+
+  <!-- shared savings coin -->
+  <circle cx="160" cy="153" r="25" fill="#dcff74" stroke="#315e52" stroke-width="3" filter="url(#shadow)"/>
+  <text x="160" y="162" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" font-weight="900" fill="#315e52">₹</text>
+  <path d="M160 128v-14M160 114c-10-10-20-13-30-11M160 114c10-10 20-13 30-11" fill="none" stroke="#315e52" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="130" cy="103" r="5" fill="#76cba9"/><circle cx="190" cy="103" r="5" fill="#76cba9"/>
+
+  <!-- compact NCF wordmark -->
+  <rect x="74" y="186" width="172" height="42" rx="21" fill="#315e52"/>
+  <text x="160" y="214" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" font-weight="900" letter-spacing="7" fill="#efffb1">NCF</text>
+</svg>
